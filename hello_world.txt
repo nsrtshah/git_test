@@ -1,1 +1,2 @@
 hello world!
+I want to check commit message in VS code.
